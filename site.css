@@ -136,3 +136,7 @@ section h2::after{content:"";display:block;width:56px;height:4px;background:var(
 .plans .tag{background:var(--or);color:#000!important}
 footer,.foot{border-top:3px solid var(--or)}
 .foot{background:#000;color:#c9c9c9}
+.layervid{margin:20px 0 0}
+.layervid video{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:#f4f3ef}
+.layervid figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.layergrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}

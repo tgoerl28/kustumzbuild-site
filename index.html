@@ -41,8 +41,8 @@
         <p class="fine">The first 100 companies lock in founding pricing for life. No payment to claim a spot. Works in your browser on a phone, tablet or computer, and as an app on Android.</p>
       </div>
       <figure class="shots layered">
-        <img class="desk" src="img/layers-all.jpg" alt="KustumzBlueprint 3D view of a sample bathroom with the framing, drains and vents, and water lines layers showing behind the finished fixtures" width="1400" height="910">
-        <figcaption>KustumzBlueprint 3D, with the framing, drains and vents, and water lines layers showing.</figcaption>
+        <img class="desk" src="img/hero-primary-bath.jpg" alt="KustumzBuild on a computer showing a primary bath in KustumzBlueprint 3D with the framing, plumbing and electrical layers on" width="1200" height="750">
+        <figcaption>A primary bath in KustumzBlueprint 3D, with the framing, plumbing and electrical layers on.</figcaption>
       </figure>
     </div>
     <p class="wrap sample">Screens show sample data.</p>
@@ -108,11 +108,16 @@
     <div class="wrap">
       <h2>See behind the walls, layer by layer</h2>
       <p>Show your client the finished room, then turn on the layers underneath. Everyone sees what goes in the walls before the first one comes down.</p>
-      <div class="layergrid">
-        <figure><img src="img/layer-finished.jpg" alt="Sample bathroom in 3D, finished room" width="720" height="468"><figcaption>Finished room</figcaption></figure>
-        <figure><img src="img/layer-framing.jpg" alt="Sample bathroom in 3D with the wall framing showing" width="720" height="468"><figcaption>Framing</figcaption></figure>
-        <figure><img src="img/layer-drains.jpg" alt="Sample bathroom in 3D with the drain and vent lines showing" width="720" height="468"><figcaption>Drains and vents</figcaption></figure>
-        <figure><img src="img/layer-water.jpg" alt="Sample bathroom in 3D with the hot and cold water lines showing" width="720" height="468"><figcaption>Water lines</figcaption></figure>
+      <figure class="layervid">
+        <video autoplay muted loop playsinline preload="metadata" poster="img/layers-turning-poster.jpg" aria-label="A sample bathroom in 3D turning slowly as the framing, drains and vents, water lines, electrical and fixtures come on one layer at a time" width="1280" height="720">
+          <source src="img/layers-turning.mp4" type="video/mp4">
+          <img src="img/layers-turning-poster.jpg" alt="Sample bathroom in 3D, finished room" width="1280" height="720">
+        </video>
+        <figcaption>Framing, drains and vents, water lines, electrical and fixtures, one layer at a time.</figcaption>
+      </figure>
+      <div class="layergrid two">
+        <figure><img src="img/layer-finished-wide.jpg" alt="Sample bathroom in 3D, finished room" width="1200" height="900"><figcaption>Finished room</figcaption></figure>
+        <figure><img src="img/layer-all-wide.jpg" alt="Sample bathroom in 3D with the framing, drains and vents, water lines and electrical layers all showing" width="1200" height="900"><figcaption>Every layer on, electrical included</figcaption></figure>
       </div>
     </div>
   </section>
@@ -210,7 +215,6 @@
     <div class="wrap narrow">
       <h2>Questions contractors ask</h2>
       <details><summary>Does it work on my phone?</summary><p>Yes. It works in the browser on any phone, tablet or computer, and as an app on Android. On an iPhone, open it in Safari and add it to your Home Screen. The iPhone App Store app is coming soon.</p></details>
-      <details><summary>Can I bring my old data over?</summary><p>Yes. When we set you up, we help you load your price book. If you are moving from Contractor Foreman, we can bring your job files over from its export.</p></details>
       <details><summary>Does my crew see my prices?</summary><p>No. Your crew sees their jobs, schedule and time cards, never your prices or pay.</p></details>
       <details><summary>What if there is no signal on the job?</summary><p>Keep working. What you enter is saved on the device and sends when the signal comes back.</p></details>
       <details><summary>How do my customers pay?</summary><p>By PayPal, Venmo, Cash App, Zelle or check, from the invoice. Card and bank payments are coming soon.</p></details>
@@ -266,6 +270,9 @@
   document.getElementById('galNext').addEventListener('click',()=>step(1));
   t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
 }
+</script>
+<script>
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();v.controls=true;});}
 </script>
 </body>
 </html>
