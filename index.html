@@ -319,7 +319,7 @@
 </script>
 <script>
 (function(){
-  var v=document.querySelector('.layervid video');if(!v)return;
+  var v=document.querySelector('#layers .layervid video');if(!v)return;
   var fig=v.closest('.layervid');
   var btn=document.createElement('button');btn.type='button';btn.className='vidplay';btn.setAttribute('aria-label','Play the layers clip');btn.innerHTML='<span aria-hidden="true">&#9654;</span> Play the clip';
   fig.querySelector('.vidwrap').appendChild(btn);
