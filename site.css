@@ -124,3 +124,15 @@ figure{margin:0}
 .callout{border-left:4px solid var(--or);background:var(--band);padding:14px 18px;border-radius:0 12px 12px 0;margin:1em 0}
 
 .tagline{margin:0 0 10px;font-size:15px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--or)}
+
+/* Black and orange version */
+:root{color-scheme:dark;--bg:#000000;--band:#111111;--ink:#ffffff;--soft:#c9c9c9;--line:#2e2e2e;--or:#fc7a3c;--orbg:#fc7a3c}
+.btn{color:#000!important}
+.btn.ghost{color:#fff!important;border-color:#fc7a3c}
+.nav{background:#000;border-bottom:3px solid var(--or)}
+.hero{background:#000;border-bottom:4px solid var(--or)}
+.features,.demo,.compare{background:#111111;border-top:1px solid #2e2e2e;border-bottom:1px solid #2e2e2e}
+section h2::after{content:"";display:block;width:56px;height:4px;background:var(--or);border-radius:2px;margin-top:14px}
+.plans .tag{background:var(--or);color:#000!important}
+footer,.foot{border-top:3px solid var(--or)}
+.foot{background:#000;color:#c9c9c9}
