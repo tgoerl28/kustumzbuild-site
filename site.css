@@ -98,7 +98,7 @@ figure{margin:0}
 .checks li{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--band)}
 .checks b{color:var(--or)}
 .about{border-top:1px solid var(--line)}
-.foot{background:#111827;color:#d1d5db;padding:28px 0;font-size:15px}
+.foot{background:#000;color:#d1d5db;padding:28px 0;font-size:15px}
 .foot a{color:#fdba74}
 .footrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:860px){.aboutgrid{grid-template-columns:minmax(0,1fr)}.workgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.layergrid{grid-template-columns:repeat(2,minmax(0,1fr))}.stand,.demogrid{grid-template-columns:minmax(0,1fr)}.herogrid,.gmailgrid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:36px}}
