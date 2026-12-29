@@ -71,7 +71,8 @@ figure{margin:0}
 .slide{flex:none;scroll-snap-align:start;min-width:0}
 .slide img{height:450px;width:auto;max-width:none;border-radius:14px;border:1px solid var(--line);background:#111}
 .slide figcaption{margin-top:8px;font-weight:600;font-size:15px;max-width:300px}
-@media(max-width:560px){.slide img{height:auto;width:auto;max-height:380px;max-width:calc(100vw - 44px)}}
+.track{container-type:inline-size}
+@media(max-width:560px){.slide img{height:auto;width:auto;max-height:380px;max-width:calc(100vw - 64px);max-width:calc(100cqw - 4px)}}
 @media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
 .workgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
 .workgrid img{border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%;height:auto}
